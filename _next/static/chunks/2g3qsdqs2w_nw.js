@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,99406,i=>{"use strict";var e=i.i(42224);i.i(40073),i.s(["default",0,()=>(0,e.jsx)("div",{children:(0,e.jsx)("h1",{children:"Netflix home"})})])},43894,function(i){i.n(i.i(99406))}]);
